@@ -10,7 +10,7 @@
 ![Security scan](https://img.shields.io/badge/security-Checkov%20%C2%B7%20Trivy-2E7D32)
 
 A deployable, production-patterned **hybrid cloud for a retail bank**, built entirely as code.
-It started as my capstone for the Post Graduate Diploma in Modern Networks and Cloud Computing at Lambton College, *Secure & Scalable Hybrid Cloud Network for N-Financial Bank*: the bank's on-premises network was first modelled in Cisco Packet Tracer, then migrated to a hybrid design on **Microsoft Azure**, implemented end-to-end with **Terraform**, **GitHub Actions (OIDC)** and **automated security and network tests**. Since then I have extended it with a containerised fraud-detection service on **AKS** (Docker, Helm), **Azure Policy** guardrails, **SLO-based alerting** and **FinOps** reporting.
+An individual project that began as my capstone for the Post Graduate Diploma in Modern Networks and Cloud Computing at Lambton College, *Secure & Scalable Hybrid Cloud Network for N-Financial Bank*: the bank's on-premises network was first modelled in Cisco Packet Tracer, then migrated to a hybrid design on **Microsoft Azure**, implemented end-to-end with **Terraform**, **GitHub Actions (OIDC)** and **automated security and network tests**. Since then I have extended it on my own with a containerised fraud-detection service on **AKS** (Docker, Helm), **Azure Policy** guardrails, **SLO-based alerting** and **FinOps** reporting.
 
 > One command builds a simulated on-premises data centre, an Azure landing zone, the encrypted link between them, a load-balanced web tier behind a WAF, a private application tier, private-endpoint databases, centralised logging, backups and budgets. Another command removes all of it.
 
